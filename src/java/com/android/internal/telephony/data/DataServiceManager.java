@@ -234,11 +234,11 @@ public class DataServiceManager extends Handler {
         }
     }
 
-    private final class DataServiceCallbackWrapper extends IDataServiceCallback.Stub {
+    public class DataServiceCallbackWrapper extends IDataServiceCallback.Stub {
 
         private final String mTag;
 
-        DataServiceCallbackWrapper(String tag) {
+        public DataServiceCallbackWrapper(String tag) {
             mTag = tag;
         }
 
